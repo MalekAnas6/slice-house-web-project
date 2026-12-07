@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Slice House | Order Online</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="global.css">
+  <link rel="stylesheet" href="form.css">
+</head>
+<body>
+
+  <header>
+    <span class="logo">Slice House</span>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="combos.html">Combos</a>
+      <a href="order.html">Order</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h1>Place Your Order</h1>
+    <p>Fields marked with <span class="required-mark">*</span> are required.</p>
+
+    <form action="#" method="post">
+
+      <fieldset>
+        <legend>Your Details</legend>
+        <label for="name">Full name <span class="required-mark">*</span></label>
+        <input type="text" id="name" name="fullname" placeholder="e.g. Sara Ahmed" required><br>
+
+        <label for="email">Email <span class="required-mark">*</span></label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required><br>
+
+        <label for="phone">Phone</label>
+        <input type="number" id="phone" name="phone" placeholder="01012345678"><br>
+
+        <label for="password">Order PIN</label>
+        <input type="password" id="password" name="pin" placeholder="4-digit secret"><br>
+
+        <label for="date">Delivery date</label>
+        <input type="date" id="date" name="delivery_date" required>
+      </fieldset>
+
+      <fieldset>
+        <legend>Your Pizza</legend>
+
+        <p><strong>Size:</strong>
+          <input type="radio" id="small" name="size" value="small">
+          <label class="choice" for="small">Small</label>
+          <input type="radio" id="medium" name="size" value="medium" checked>
+          <label class="choice" for="medium">Medium</label>
+          <input type="radio" id="large" name="size" value="large">
+          <label class="choice" for="large">Large</label>
+        </p>
+
+        <label for="type">Pizza type</label>
+        <select id="type" name="pizza_type">
+          <option value="margherita">Margherita</option>
+          <option value="pepperoni" selected>Pepperoni</option>
+          <option value="fourcheese">Four Cheese</option>
+          <option value="bbq">BBQ Chicken</option>
+        </select><br>
+
+        <label for="qty">Quantity</label>
+        <input type="number" id="qty" name="quantity" value="1" required>
+
+        <p><strong>Extra toppings:</strong>
+          <input type="checkbox" id="olives" name="topping" value="olives">
+          <label class="choice" for="olives">Olives</label>
+          <input type="checkbox" id="mushrooms" name="topping" value="mushrooms" checked>
+          <label class="choice" for="mushrooms">Mushrooms</label>
+          <input type="checkbox" id="onions" name="topping" value="onions">
+          <label class="choice" for="onions">Onions</label>
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Extra Info</legend>
+        <label for="address">Address <span class="required-mark">*</span></label>
+        <textarea id="address" name="address" rows="3" cols="30" placeholder="Street, building, floor..." required></textarea><br>
+
+        <label for="notes">Notes</label>
+        <textarea id="notes" name="notes" rows="3" cols="30" placeholder="No onions, ring the bell twice..."></textarea><br>
+
+        <label for="photo">Photo (optional)</label>
+        <input type="file" id="photo" name="photo">
+      </fieldset>
+
+      <button type="submit">Send Order</button>
+      <button type="reset">Clear</button>
+      <button type="button">Need Help?</button>
+    </form>
+  </div>
+
+  <footer>
+    <small>&copy; 2026 Slice House. All rights reserved.</small>
+  </footer>
+
+</body>
+</html>

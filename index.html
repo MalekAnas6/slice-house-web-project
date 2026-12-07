@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Slice House | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="global.css">
+  <style>
+    /* kept internal on purpose to demo the 2nd way of adding CSS */
+    .hero {
+      background-image: linear-gradient(to right, #7a1f1f, #d9822b);
+      color: #ffffff;
+      padding: 40px 20px;
+      text-align: center;
+      border-radius: 12px;
+    }
+    .hero h1 { color: #ffffff; text-shadow: 2px 2px 5px #3a0e0e; }
+    .card {
+      display: inline-block;
+      width: 31%;
+      margin: 1%;
+      padding: 15px;
+      background-color: rgba(201, 166, 107, 0.25);
+      border: 2px solid #c9a66b;
+      border-radius: 10px;
+      vertical-align: top;
+      text-align: center;
+    }
+    .card:hover { background-color: rgba(201, 166, 107, 0.5); }
+  </style>
+</head>
+<body>
+
+  <header>
+    <span class="logo">Slice House</span>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="combos.html">Combos</a>
+      <a href="order.html">Order</a>
+    </nav>
+  </header>
+
+  <div class="container">
+
+    <!-- Hero section -->
+    <div class="hero">
+      <h1>Fresh Pizza, Made Daily</h1>
+      <p>Hand-stretched dough, <em>slow-cooked</em> sauce, and <strong>real mozzarella</strong>.</p>
+    </div>
+
+    <h2>Welcome</h2>
+    <p>At Slice House we believe a great pizza needs only a few honest ingredients. Everything is baked in a stone oven at <mark>250&deg;C</mark> for a crisp crust and a soft centre.</p>
+    <p>Browse the <a href="menu.html">menu</a>, check our <a href="combos.html">combo deals</a>, or jump straight to <a href="order.html">ordering</a>.</p>
+
+    <hr>
+
+    <h2>Why Choose Us?</h2>
+    <div class="card">
+      <h3>Fresh</h3>
+      <p>Dough prepared every morning.</p>
+    </div>
+    <div class="card">
+      <h3>Fast</h3>
+      <p>Ready in under <b>20 minutes</b>.</p>
+    </div>
+    <div class="card">
+      <h3>Fair</h3>
+      <p>Prices that suit every <i>budget</i>.</p>
+    </div>
+
+    <hr>
+
+    <h2>Opening Hours</h2>
+    <ul>
+      <li>Sunday &ndash; Thursday: 12:00 PM to 11:00 PM</li>
+      <li>Friday &ndash; Saturday: 12:00 PM to 1:00 AM</li>
+    </ul>
+    <!-- Comment: a nested list could be added here later -->
+  </div>
+
+  <footer>
+    <small>&copy; 2026 Slice House. Pizza<sup>&reg;</sup> lovers welcome. | Call: H<sub>2</sub>Oven-123</small>
+  </footer>
+
+</body>
+</html>

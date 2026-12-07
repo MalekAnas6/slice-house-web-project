@@ -1,0 +1,58 @@
+/* ===== menu.css (Member 2) ===== */
+dl { margin: 0; }
+
+dt {
+  font-family: Georgia, serif;
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #7a1f1f;
+  margin-top: 20px;
+  padding: 8px 12px;
+  background-color: rgba(201, 166, 107, 0.3);
+  border-left: 6px solid #7a1f1f;
+}
+
+dd {
+  margin: 0 0 0 20px;
+  padding: 8px 12px;
+  border-bottom: 1px dotted #c9a66b;
+}
+
+dl > dt:first-child { margin-top: 0; }
+dd:nth-child(even) { background-color: #fbf5ea; }
+
+.price {
+  display: inline-block;
+  width: 80px;
+  padding: 2px 8px;
+  background-color: #7a1f1f;
+  color: #ffffff;
+  text-align: center;
+  font-weight: bold;
+  border-radius: 20px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 0 8px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  color: #ffffff;
+  background-color: #3c7a3c;
+  border-radius: 5px;
+}
+
+.note {
+  font-style: italic;
+  text-align: center;
+  color: #6b6b6b;
+}
+
+.spicy-note {
+  display: none; /* hidden: takes no space */
+}
+
+.reserved-space {
+  visibility: hidden; /* hidden: still takes space */
+  height: 10px;
+}

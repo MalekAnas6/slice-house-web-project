@@ -1,0 +1,66 @@
+/* ===== form.css (Member 4) ===== */
+form { margin: 20px 0; }
+
+fieldset {
+  margin-bottom: 20px;
+  padding: 15px 20px;
+  border: 2px solid #c9a66b;
+  border-radius: 10px;
+}
+
+legend {
+  padding: 0 10px;
+  font-family: Georgia, serif;
+  font-weight: bold;
+  color: #7a1f1f;
+}
+
+label {
+  display: inline-block;
+  width: 140px;
+  margin: 8px 0;
+  font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+  width: 60%;
+  padding: 8px;
+  border: 1px solid #b9a98a;
+  border-radius: 6px;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+input[type="radio"],
+input[type="checkbox"] { margin: 0 4px 0 12px; }
+
+.choice {
+  display: inline-block;
+  width: auto;
+  font-weight: normal;
+  margin-right: 10px;
+}
+
+textarea { vertical-align: top; }
+
+button {
+  display: inline-block;
+  padding: 10px 24px;
+  margin-right: 8px;
+  border: none;
+  border-radius: 20px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button[type="submit"] { background-color: #7a1f1f; color: #ffffff; }
+button[type="reset"]  { background-color: #e3d9c8; color: #2b2b2b; }
+button[type="button"] { background-color: #c9a66b; color: #2b2b2b; }
+button:hover { opacity: 0.8; }
+
+.required-mark { color: #b00020; }
